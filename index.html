@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="¡Ay, Qué Café! — Cafeteria mexicana kitsch com cafés excêntricos, sabores picantes, muito bom humor e estética vibrante.">
+  <title>¡Ay, Qué Café! — Cafeteria Mexicana Kitsch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="brand" aria-label="¡Ay, Qué Café! - Ir para o início">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="44" height="44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="30" fill="#F3A732" stroke="#F8F8F6" stroke-width="3"/>
+            <path d="M22 14C22 11 25 11 25 8M32 13C32 10 35 10 35 7M42 14C42 11 45 11 45 8" stroke="#B82927" stroke-width="2.8" stroke-linecap="round"/>
+            <path d="M16 24H44V39C44 46.732 37.732 53 30 53C22.268 53 16 46.732 16 39V24Z" fill="#F8F8F6" stroke="#231815" stroke-width="3"/>
+            <path d="M44 28H49C52.3137 28 55 30.6863 55 34C55 37.3137 52.3137 40 49 40H44" stroke="#231815" stroke-width="3" stroke-linecap="round"/>
+            <path d="M18 33H42" stroke="#009B4D" stroke-width="4"/>
+            <circle cx="24" cy="41" r="2.2" fill="#B82927"/>
+            <circle cx="30" cy="41" r="2.2" fill="#F3A732"/>
+            <circle cx="36" cy="41" r="2.2" fill="#009B4D"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">¡Ay, Qué Café!</span>
+          <span class="brand-tagline">Cafetería Kitsch &amp; Caos Aromático</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Início</a></li>
+          <li><a href="#cardapio" class="nav-link">Cardápio Loco</a></li>
+          <li><a href="#sobre" class="nav-link">Nuestra Casa</a></li>
+          <li><a href="#contato" class="nav-link nav-link--destaque">Visítanos</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="papel-picado" aria-hidden="true">
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-container">
+        <div class="hero-content">
+          <p class="hero-kicker">100% Arábica • 200% Drama &amp; Alegria</p>
+          <h1 id="hero-title" class="hero-title">Café tan bueno que faz até cacto dançar cumbia.</h1>
+          <p class="hero-subtitle">
+            Misturamos grãos especiais, especiarias mexicanas, pimenta na medida certa e receitas absurdas para acordar sua alma com cor, sabor y mucho corazón.
+          </p>
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn-primary">¡Ver o Cardápio Loco!</a>
+            <a href="#sobre" class="btn-secondary">Conhecer la Casa</a>
+          </div>
+        </div>
+
+        <figure class="hero-illustration">
+          <svg viewBox="0 0 360 360" class="calavera-svg" role="img" aria-label="Ilustração alegre de uma caveira mexicana estilizada com coroa de flores de cempasúchil, cactos laterais e uma xícara fumegante de café">
+            <defs>
+              <radialGradient id="solFundo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#F8F8F6"/>
+                <stop offset="68%" stop-color="#F3A732"/>
+                <stop offset="100%" stop-color="#B82927"/>
+              </radialGradient>
+            </defs>
+
+            <circle cx="180" cy="176" r="144" fill="url(#solFundo)" stroke="#F8F8F6" stroke-width="6" stroke-dasharray="14 8"/>
+            <circle cx="180" cy="176" r="126" fill="#007439" stroke="#F3A732" stroke-width="4"/>
+
+            <!-- Cacto esquerdo -->
+            <g transform="translate(36, 175)">
+              <rect x="20" y="16" width="22" height="92" rx="11" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+              <path d="M20 56H10C5 56 2 52 2 47V34C2 29 6 26 10 26C14 26 17 29 17 34V43H20" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+              <path d="M42 66H52C57 66 60 62 60 57V46C60 41 56 38 52 38C48 38 45 41 45 46V53H42" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+              <circle cx="31" cy="12" r="7" fill="#B82927" stroke="#231815" stroke-width="2"/>
+              <circle cx="31" cy="12" r="2.5" fill="#F3A732"/>
+            </g>
+
+            <!-- Cacto direito -->
+            <g transform="translate(262, 180)">
+              <rect x="20" y="14" width="22" height="88" rx="11" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+              <path d="M20 52H10C5 52 2 48 2 43V32C2 27 6 24 10 24C14 24 17 27 17 32V39H20" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+              <circle cx="31" cy="10" r="7" fill="#F3A732" stroke="#231815" stroke-width="2"/>
+              <circle cx="31" cy="10" r="2.5" fill="#B82927"/>
+            </g>
+
+            <!-- Coroa de flores de cempasúchil -->
+            <g>
+              <circle cx="122" cy="86" r="22" fill="#F3A732" stroke="#231815" stroke-width="3"/>
+              <circle cx="122" cy="86" r="12" fill="#F8F8F6"/>
+              <circle cx="122" cy="86" r="5" fill="#B82927"/>
+
+              <circle cx="238" cy="86" r="22" fill="#F3A732" stroke="#231815" stroke-width="3"/>
+              <circle cx="238" cy="86" r="12" fill="#F8F8F6"/>
+              <circle cx="238" cy="86" r="5" fill="#B82927"/>
+
+              <circle cx="180" cy="68" r="28" fill="#B82927" stroke="#231815" stroke-width="3"/>
+              <circle cx="180" cy="68" r="16" fill="#F3A732"/>
+              <circle cx="180" cy="68" r="7" fill="#F8F8F6"/>
+
+              <ellipse cx="148" cy="74" rx="10" ry="6" transform="rotate(-24 148 74)" fill="#009B4D" stroke="#231815" stroke-width="2"/>
+              <ellipse cx="212" cy="74" rx="10" ry="6" transform="rotate(24 212 74)" fill="#009B4D" stroke="#231815" stroke-width="2"/>
+            </g>
+
+            <!-- Calavera alegre -->
+            <path d="M110 158C110 112 140 86 180 86C220 86 250 112 250 158C250 183 238 197 228 205V228C228 242 216 250 198 250H162C144 250 132 242 132 228V205C122 197 110 183 110 158Z" fill="#F8F8F6" stroke="#231815" stroke-width="4"/>
+            <path d="M180 100L190 114L180 128L170 114Z" fill="#009B4D" stroke="#231815" stroke-width="2"/>
+            <circle cx="152" cy="114" r="4.5" fill="#B82927"/>
+            <circle cx="208" cy="114" r="4.5" fill="#B82927"/>
+
+            <circle cx="148" cy="158" r="22" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+            <circle cx="148" cy="158" r="13" fill="#231815"/>
+            <circle cx="144" cy="153" r="4.5" fill="#F8F8F6"/>
+            <circle cx="153" cy="162" r="2.5" fill="#F3A732"/>
+
+            <circle cx="212" cy="158" r="22" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+            <circle cx="212" cy="158" r="13" fill="#231815"/>
+            <circle cx="208" cy="153" r="4.5" fill="#F8F8F6"/>
+            <circle cx="217" cy="162" r="2.5" fill="#F3A732"/>
+
+            <circle cx="127" cy="186" r="8" fill="#B82927" opacity="0.85"/>
+            <circle cx="233" cy="186" r="8" fill="#B82927" opacity="0.85"/>
+            <path d="M180 172C174 179 169 187 174 192C177 195 180 191 180 189C180 191 183 195 186 192C191 187 186 179 180 172Z" fill="#B82927" stroke="#231815" stroke-width="2"/>
+            <path d="M148 214C160 227 200 227 212 214" stroke="#231815" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M162 213V227M174 215V229M186 215V229M198 213V227" stroke="#231815" stroke-width="2.5" stroke-linecap="round"/>
+
+            <!-- Xícara fumegante -->
+            <g transform="translate(115, 242)">
+              <path d="M35 2C35 -6 43 -6 43 -13M63 0C63 -8 71 -8 71 -15M91 2C91 -6 99 -6 99 -13" stroke="#F8F8F6" stroke-width="4" stroke-linecap="round"/>
+              <path d="M18 14H108V54C108 70 95 82 78 82H48C31 82 18 70 18 54V14Z" fill="#B82927" stroke="#231815" stroke-width="4"/>
+              <path d="M108 24H122C131 24 138 31 138 40C138 49 131 56 122 56H108" fill="none" stroke="#231815" stroke-width="4.5" stroke-linecap="round"/>
+              <rect x="20" y="34" width="86" height="14" fill="#F3A732"/>
+              <path d="M24 41L34 35L44 41L54 35L64 41L74 35L84 41L94 35L104 41" fill="none" stroke="#007439" stroke-width="3" stroke-linejoin="round"/>
+              <ellipse cx="63" cy="84" rx="64" ry="10" fill="#009B4D" stroke="#231815" stroke-width="3.5"/>
+            </g>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <div class="serrated-divider serrated-divider--hero" aria-hidden="true"></div>
+
+    <section id="cardapio" class="menu-section" aria-labelledby="cardapio-title">
+      <!-- Cabeçalho do cardápio com El Primo e El Macho nas laterais em off-white -->
+      <div class="menu-top-stage">
+        <figure class="random-cameo random-cameo--el-primo">
+          <img src="foto2.png" alt="El Primo apontando para cima com máscara azul de lucha libre">
+          <figcaption class="cameo-bubble cameo-bubble--green">¡EL PRIMO APROVA!</figcaption>
+        </figure>
+
+        <div class="section-header">
+          <div class="marigold-ornament" aria-hidden="true">
+            <svg viewBox="0 0 120 36" width="120" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="4" y1="18" x2="36" y2="18" stroke="#B82927" stroke-width="3" stroke-linecap="round"/>
+              <line x1="84" y1="18" x2="116" y2="18" stroke="#B82927" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="60" cy="18" r="14" fill="#F3A732" stroke="#231815" stroke-width="2.5"/>
+              <circle cx="60" cy="18" r="8" fill="#F8F8F6"/>
+              <circle cx="60" cy="18" r="3.5" fill="#B82927"/>
+              <circle cx="40" cy="18" r="5" fill="#009B4D"/>
+              <circle cx="80" cy="18" r="5" fill="#009B4D"/>
+            </svg>
+          </div>
+          <h2 id="cardapio-title" class="section-title">Cardápio de Cafés Excêntricos</h2>
+          <p class="section-subtitle">
+            Seis criações nada discretas — metade poesia barista, metade novela mexicana em ponto de ebulição.
+          </p>
+        </div>
+
+        <figure class="random-cameo random-cameo--el-macho">
+          <img src="foto1.png" alt="El Macho de braços abertos com capa vermelha surgindo aleatoriamente na página">
+          <figcaption class="cameo-bubble">¡EL MACHO ESPRESSO!</figcaption>
+        </figure>
+      </div>
+
+      <div class="cards-grid">
+        <!-- CARD 1: El Diablito Chocolatudo -->
+        <article class="coffee-card coffee-card--red">
+          <div class="card-media">
+            <svg viewBox="0 0 360 240" role="img" aria-label="Ilustração de uma caneca diabinho com chifres, chocolate derretido e pimentas vermelhas" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" fill="#B82927"/>
+              <circle cx="180" cy="128" r="86" fill="#8E1B19"/>
+              <circle cx="180" cy="128" r="66" fill="#F3A732" opacity="0.25"/>
+              <path d="M148 54C148 42 160 42 160 30M180 48C180 36 192 36 192 24M212 54C212 42 224 42 224 30" stroke="#F3A732" stroke-width="5" stroke-linecap="round"/>
+              <path d="M236 96H256C270 96 280 106 280 120C280 134 270 144 256 144H236" fill="none" stroke="#231815" stroke-width="7" stroke-linecap="round"/>
+              <path d="M124 82H236V154C236 178 216 196 192 196H168C144 196 124 178 124 154V82Z" fill="#231815" stroke="#F8F8F6" stroke-width="4"/>
+              <path d="M132 82C116 74 114 54 126 44C130 58 140 68 150 74Z" fill="#F3A732" stroke="#231815" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M228 82C244 74 246 54 234 44C230 58 220 68 210 74Z" fill="#F3A732" stroke="#231815" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M126 84H234V104C226 112 218 100 210 112C202 124 194 102 184 114C174 126 164 100 154 110C144 120 134 102 126 108Z" fill="#542818"/>
+              <path d="M152 134L170 142" stroke="#F3A732" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M208 134L190 142" stroke="#F3A732" stroke-width="4.5" stroke-linecap="round"/>
+              <circle cx="162" cy="147" r="5" fill="#F8F8F6"/>
+              <circle cx="198" cy="147" r="5" fill="#F8F8F6"/>
+              <path d="M164 166C174 175 186 175 196 166" fill="none" stroke="#F3A732" stroke-width="4" stroke-linecap="round"/>
+              <path d="M84 178C96 154 118 148 132 156C124 172 104 186 84 178Z" fill="#F3A732" stroke="#231815" stroke-width="3.5"/>
+              <path d="M132 156C138 150 144 148 148 152" stroke="#009B4D" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="180" cy="200" rx="84" ry="12" fill="#009B4D" stroke="#231815" stroke-width="3.5"/>
+            </svg>
+            <span class="card-badge">Picante &amp; Dramático</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">El Diablito Chocolatudo</h3>
+            <p class="card-desc">
+              Espresso duplo com chocolate amargo 70%, canela em rama y una pizca generosa de pimenta caiena. Tão intenso que despierta hasta tus antepassados no primeiro gole.
+            </p>
+            <div class="card-footer">
+              <span class="card-price">R$ 22,90</span>
+              <a href="#contato" class="btn-card">¡Quiero ya!</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2: Luchador da Segunda-Feira -->
+        <article class="coffee-card coffee-card--green">
+          <div class="card-media">
+            <svg viewBox="0 0 360 240" role="img" aria-label="Ilustração de um copo musculoso de cold brew usando máscara de lucha libre vermelha e dourada" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" fill="#009B4D"/>
+              <line x1="0" y1="68" x2="360" y2="68" stroke="#007439" stroke-width="6"/>
+              <line x1="0" y1="124" x2="360" y2="124" stroke="#007439" stroke-width="6"/>
+              <line x1="0" y1="180" x2="360" y2="180" stroke="#007439" stroke-width="6"/>
+              <path d="M126 126C98 126 84 114 84 96C84 84 94 78 104 82C110 85 110 95 104 100H126" fill="#F3A732" stroke="#231815" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M234 126C262 126 276 114 276 96C276 84 266 78 256 82C250 85 250 95 256 100H234" fill="#F3A732" stroke="#231815" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M128 54H232L220 198H140L128 54Z" fill="#3B231A" stroke="#231815" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M131 74H229L224 140H136L131 74Z" fill="#B82927"/>
+              <ellipse cx="160" cy="104" rx="16" ry="12" fill="#F3A732" stroke="#231815" stroke-width="3"/>
+              <ellipse cx="200" cy="104" rx="16" ry="12" fill="#F3A732" stroke="#231815" stroke-width="3"/>
+              <circle cx="160" cy="104" r="6" fill="#231815"/>
+              <circle cx="200" cy="104" r="6" fill="#231815"/>
+              <path d="M162 124H198C198 134 162 134 162 124Z" fill="#F8F8F6" stroke="#231815" stroke-width="2.5"/>
+              <path d="M124 54C124 40 144 36 156 44C168 32 192 32 204 44C216 36 236 40 236 54Z" fill="#F8F8F6" stroke="#231815" stroke-width="3.5"/>
+              <path d="M204 42L222 14" stroke="#F3A732" stroke-width="7" stroke-linecap="round"/>
+              <rect x="136" y="156" width="88" height="16" rx="4" fill="#231815"/>
+              <circle cx="180" cy="164" r="13" fill="#F3A732" stroke="#231815" stroke-width="3"/>
+              <polygon points="180,155 183,161 190,161 184,165 186,172 180,168 174,172 176,165 170,161 177,161" fill="#B82927"/>
+            </svg>
+            <span class="card-badge">Golpe de Cafeína</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Luchador da Segunda-Feira</h3>
+            <p class="card-desc">
+              Cold brew triplo com leite condensado tostado, cardamomo y espuma salgada de caramelo. Feito para dar uma chave de braço na preguiça y mandar o sono para la lona.
+            </p>
+            <div class="card-footer">
+              <span class="card-price">R$ 24,50</span>
+              <a href="#contato" class="btn-card">¡A la lona!</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3: Frida no Rolê de Horchata -->
+        <article class="coffee-card coffee-card--gold">
+          <div class="card-media">
+            <svg viewBox="0 0 360 240" role="img" aria-label="Ilustração de uma taça de horchata latte com coroa de flores coloridas, sobrancelha marcante e brincos festivos" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" fill="#F3A732"/>
+              <circle cx="180" cy="126" r="92" fill="#E5921A"/>
+              <circle cx="116" cy="144" r="9" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+              <circle cx="244" cy="144" r="9" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+              <path d="M132 76H228L216 196H144L132 76Z" fill="#F8F8F6" stroke="#231815" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M136 112C158 104 176 126 198 114C212 106 220 116 224 114L216 194H144Z" fill="#C68B59"/>
+              <circle cx="142" cy="72" r="16" fill="#B82927" stroke="#231815" stroke-width="3"/>
+              <circle cx="142" cy="72" r="6" fill="#F3A732"/>
+              <circle cx="180" cy="64" r="19" fill="#009B4D" stroke="#231815" stroke-width="3"/>
+              <circle cx="180" cy="64" r="7" fill="#F8F8F6"/>
+              <circle cx="218" cy="72" r="16" fill="#B82927" stroke="#231815" stroke-width="3"/>
+              <circle cx="218" cy="72" r="6" fill="#F3A732"/>
+              <path d="M150 118C162 110 174 116 180 120C186 116 198 110 210 118" fill="none" stroke="#231815" stroke-width="5.5" stroke-linecap="round"/>
+              <circle cx="162" cy="132" r="5" fill="#231815"/>
+              <circle cx="198" cy="132" r="5" fill="#231815"/>
+              <path d="M172 152C177 156 183 156 188 152" fill="none" stroke="#B82927" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+            <span class="card-badge">Arte em Copo</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Frida no Rolê de Horchata</h3>
+            <p class="card-desc">
+              Latte gelado sobre horchata artesanal de arroz com baunilha, cravo y flores comestíveis de hibisco. Um autorretrato cremoso, floral y lleno de personalidade.
+            </p>
+            <div class="card-footer">
+              <span class="card-price">R$ 21,00</span>
+              <a href="#contato" class="btn-card">¡Qué arte!</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 4: Mariachi Sem Despertador -->
+        <article class="coffee-card coffee-card--red">
+          <div class="card-media">
+            <svg viewBox="0 0 360 240" role="img" aria-label="Ilustração de uma caneca usando sombrero dourado gigante, bigode mexicano e notas musicais" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" fill="#8E1B19"/>
+              <text x="58" y="66" fill="#F3A732" font-size="30" font-weight="bold">♪</text>
+              <text x="278" y="64" fill="#F8F8F6" font-size="32" font-weight="bold">♫</text>
+              <text x="292" y="148" fill="#F3A732" font-size="26" font-weight="bold">♪</text>
+              <path d="M234 114H252C264 114 274 124 274 136C274 148 264 158 252 158H234" fill="none" stroke="#F8F8F6" stroke-width="7" stroke-linecap="round"/>
+              <rect x="128" y="96" width="106" height="96" rx="18" fill="#009B4D" stroke="#231815" stroke-width="4"/>
+              <path d="M144 82C148 44 212 44 216 82Z" fill="#F3A732" stroke="#231815" stroke-width="4"/>
+              <ellipse cx="180" cy="88" rx="94" ry="18" fill="#F3A732" stroke="#231815" stroke-width="4"/>
+              <path d="M104 88L122 82L140 88L158 82L176 88L194 82L212 88L230 82L248 88" fill="none" stroke="#B82927" stroke-width="3.5" stroke-linejoin="round"/>
+              <circle cx="158" cy="126" r="10" fill="#F8F8F6" stroke="#231815" stroke-width="3"/>
+              <circle cx="158" cy="126" r="4" fill="#231815"/>
+              <circle cx="202" cy="126" r="10" fill="#F8F8F6" stroke="#231815" stroke-width="3"/>
+              <circle cx="202" cy="126" r="4" fill="#231815"/>
+              <path d="M180 144C166 136 144 142 142 156C154 160 172 156 180 148C188 156 206 160 218 156C216 142 194 136 180 144Z" fill="#231815"/>
+              <polygon points="180,174 160,164 160,184" fill="#B82927" stroke="#231815" stroke-width="2.5"/>
+              <polygon points="180,174 200,164 200,184" fill="#B82927" stroke="#231815" stroke-width="2.5"/>
+              <circle cx="180" cy="174" r="5" fill="#F3A732" stroke="#231815" stroke-width="2"/>
+            </svg>
+            <span class="card-badge">Alto Volume</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Mariachi Sem Despertador</h3>
+            <p class="card-desc">
+              Quatro doses de ristretto batidas com melaço de cana, raspas de laranja-baía y um toque de anis estrelado. Depois dele, até o seu silêncio canta ranchera em dó maior.
+            </p>
+            <div class="card-footer">
+              <span class="card-price">R$ 26,00</span>
+              <a href="#contato" class="btn-card">¡Órale!</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 5: Churro Existencial de Agave -->
+        <article class="coffee-card coffee-card--green">
+          <div class="card-media">
+            <svg viewBox="0 0 360 240" role="img" aria-label="Ilustração de um cappuccino pensativo com espuma fofa e um churro crocante mergulhado" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" fill="#007439"/>
+              <path d="M74 64C74 50 94 50 94 64C94 74 80 76 80 66" fill="none" stroke="#F3A732" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="278" cy="56" r="14" fill="none" stroke="#F8F8F6" stroke-width="3" stroke-dasharray="5 4"/>
+              <g transform="rotate(24 226 68)">
+                <rect x="206" y="24" width="24" height="92" rx="10" fill="#F3A732" stroke="#231815" stroke-width="4"/>
+                <line x1="213" y1="30" x2="213" y2="108" stroke="#B82927" stroke-width="2.5"/>
+                <line x1="223" y1="30" x2="223" y2="108" stroke="#B82927" stroke-width="2.5"/>
+              </g>
+              <path d="M118 96C118 76 144 68 160 80C174 64 202 66 212 82C228 72 246 82 244 98Z" fill="#F8F8F6" stroke="#231815" stroke-width="4"/>
+              <path d="M242 108H260C272 108 282 118 282 130C282 142 272 152 260 152H242" fill="none" stroke="#231815" stroke-width="7" stroke-linecap="round"/>
+              <path d="M118 96H242V148C242 174 220 194 192 194H168C140 194 118 174 118 148V96Z" fill="#B82927" stroke="#231815" stroke-width="4"/>
+              <circle cx="158" cy="134" r="9" fill="#F8F8F6" stroke="#231815" stroke-width="3"/>
+              <circle cx="161" cy="131" r="4" fill="#231815"/>
+              <circle cx="202" cy="134" r="9" fill="#F8F8F6" stroke="#231815" stroke-width="3"/>
+              <circle cx="205" cy="131" r="4" fill="#231815"/>
+              <path d="M168 160C176 156 184 162 192 158" fill="none" stroke="#F3A732" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="180" cy="198" rx="82" ry="11" fill="#F3A732" stroke="#231815" stroke-width="3.5"/>
+            </svg>
+            <span class="card-badge">Filosófico &amp; Doce</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Churro Existencial de Agave</h3>
+            <p class="card-desc">
+              Cappuccino defumado com xarope artesanal de agave (sin alcohol), açúcar mascavo y um mini churro mergulhado na espuma. Para filosofar sobre la vida enquanto lambuza o bigode.
+            </p>
+            <div class="card-footer">
+              <span class="card-price">R$ 23,50</span>
+              <a href="#contato" class="btn-card">¡Me dá um!</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 6: Telenovela das Nove com Cajeta -->
+        <article class="coffee-card coffee-card--gold">
+          <div class="card-media">
+            <svg viewBox="0 0 360 240" role="img" aria-label="Ilustração de uma taça dramática de macchiato com calda de cajeta, holofotes e lágrimas de novela" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="240" fill="#E5921A"/>
+              <polygon points="180,220 40,0 130,0" fill="#F8F8F6" opacity="0.24"/>
+              <polygon points="180,220 230,0 320,0" fill="#F8F8F6" opacity="0.24"/>
+              <rect x="172" y="156" width="16" height="36" fill="#F8F8F6" stroke="#231815" stroke-width="3.5"/>
+              <ellipse cx="180" cy="194" rx="44" ry="10" fill="#F8F8F6" stroke="#231815" stroke-width="3.5"/>
+              <path d="M126 68H234C234 124 212 160 180 160C148 160 126 124 126 68Z" fill="#6F3E28" stroke="#231815" stroke-width="4"/>
+              <path d="M128 68H232V84C222 94 212 80 202 96C192 108 184 82 174 96C164 110 152 80 142 92C134 100 130 88 128 84Z" fill="#F3A732"/>
+              <ellipse cx="180" cy="68" rx="54" ry="12" fill="#F8F8F6" stroke="#231815" stroke-width="3.5"/>
+              <ellipse cx="180" cy="62" rx="14" ry="8" fill="#8E1B19" stroke="#231815" stroke-width="2.5"/>
+              <circle cx="160" cy="114" r="8" fill="#F8F8F6"/>
+              <circle cx="160" cy="114" r="4" fill="#231815"/>
+              <circle cx="200" cy="114" r="8" fill="#F8F8F6"/>
+              <circle cx="200" cy="114" r="4" fill="#231815"/>
+              <path d="M148 124C144 132 144 138 148 138C152 138 152 132 148 124Z" fill="#009B4D"/>
+              <ellipse cx="180" cy="134" rx="8" ry="10" fill="#B82927" stroke="#F8F8F6" stroke-width="2.5"/>
+            </svg>
+            <span class="card-badge">Puro Drama</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Telenovela das Nove com Cajeta</h3>
+            <p class="card-desc">
+              Macchiato aveludado com doce de leite de cabra (cajeta), noz-pecã caramelizada y flor de sal. Doce, dramático y cheio de reviravoltas dignas de capítulo final.
+            </p>
+            <div class="card-footer">
+              <span class="card-price">R$ 22,00</span>
+              <a href="#contato" class="btn-card">¡Qué drama!</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Eduardo (foto3.png) surgindo na faixa off-white logo acima de Nuestra Casa -->
+      <div class="menu-bottom-cameo">
+        <figure class="random-cameo random-cameo--eduardo">
+          <img src="foto3.png" alt="Eduardo de camisa vermelha sorrindo e abrindo os braços">
+          <figcaption class="cameo-bubble cameo-bubble--gold">¿Y mi café, compadre?</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="sobre" class="about-section" aria-labelledby="sobre-title">
+      <div class="about-inner">
+        <div class="about-cactus" aria-hidden="true">
+          <svg viewBox="0 0 110 150" width="96" height="132" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="40" y="34" width="30" height="94" rx="15" fill="#009B4D" stroke="#231815" stroke-width="4"/>
+            <path d="M40 84H22C14 84 10 78 10 70V52C10 44 16 40 22 40C28 40 32 45 32 52V64H40" fill="#009B4D" stroke="#231815" stroke-width="4"/>
+            <path d="M70 72H88C96 72 100 66 100 58V42C100 34 94 30 88 30C82 30 78 35 78 42V52H70" fill="#009B4D" stroke="#231815" stroke-width="4"/>
+            <path d="M26 118H84L76 144H34L26 118Z" fill="#F3A732" stroke="#231815" stroke-width="4" stroke-linejoin="round"/>
+            <line x1="30" y1="128" x2="80" y2="128" stroke="#F8F8F6" stroke-width="3" stroke-dasharray="6 5"/>
+            <circle cx="55" cy="24" r="13" fill="#B82927" stroke="#231815" stroke-width="3"/>
+            <circle cx="55" cy="24" r="5" fill="#F3A732"/>
+            <circle cx="49" cy="60" r="2.8" fill="#231815"/>
+            <circle cx="61" cy="60" r="2.8" fill="#231815"/>
+            <path d="M49 69C52 73 58 73 61 69" stroke="#231815" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <div class="about-copy">
+          <h2 id="sobre-title" class="section-title section-title--light">Nuestra Casa: Cafeína, Cor e Bom Humor</h2>
+          <p>
+            O <strong>¡Ay, Qué Café!</strong> nasceu da amizade entre uma barista brasileira obcecada por torra clara e um confeiteiro de Guadalajara que acreditava que nenhuma xícara deveria ser bege ou entediante. Aqui, o azulejo artesanal encontra o cafezinho passado na hora, e todo cliente sai mais desperto — e mais sorridente — do que entrou.
+          </p>
+          <ul class="about-pillars">
+            <li><strong>Grãos de Altitude:</strong> Microlotes de Minas Gerais e Chiapas torrados toda semana.</li>
+            <li><strong>Especiarias Reais:</strong> Canela verdadeira, pimenta selecionada, cajeta artesanal e chocolate de origem.</li>
+            <li><strong>Zero Tédio:</strong> Playlist de cumbia, bolero e MPB enquanto o vapor da máquina faz coro.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Meme "en el desierto?" (foto4.jpg) colado como foto polaroid no canto -->
+      <figure class="random-cameo random-cameo--desierto">
+        <img src="foto4.jpg" alt="Meme engraçado de um rapaz com sombreiro, bigode e poncho mexicano no deserto">
+        <figcaption class="polaroid-caption">en el desierto sin café...</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-footer">
+    <div class="papel-picado papel-picado--footer" aria-hidden="true">
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+      <span class="bandeirinha"></span>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-brand">¡Ay, Qué Café!</h2>
+        <p class="footer-note">
+          Uma cafeteria irreverente, colorida e oficialmente contra manhãs cinzentas. Traga seus amigos, seu livro ou seu drama favorito.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Onde Encontrar</h3>
+        <address class="footer-address">
+          <p>Rua das Flores de Cempasúchil, 420 — Vila Alegre</p>
+          <p>São Paulo, SP — CEP 01234-567</p>
+          <p>Telefone: <a href="tel:+5511987654321">(11) 98765-4321</a></p>
+          <p>E-mail: <a href="mailto:hola@ayquecafe.com.br">hola@ayquecafe.com.br</a></p>
+        </address>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Horário de Funcionamento</h3>
+        <ul class="hours-list">
+          <li><span>Terça a Sexta:</span> 08h00 às 20h00</li>
+          <li><span>Sábados:</span> 09h00 às 21h00</li>
+          <li><span>Domingos e Feriados:</span> 09h30 às 18h30</li>
+          <li><span>Segundas:</span> Descanso dos mariachis</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 ¡Ay, Qué Café! — Desenvolvido com HTML5 semântico, CSS3 artesanal e muito carinho por <strong>Estúdio Front-End Kitsch</strong>.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
